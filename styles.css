@@ -128,3 +128,62 @@ body:not(:has(section:target)) section:first-of-type {
     margin-left:15px;
     margin-right:15px;
 }
+
+/* === AJUSTES PARA CELULARES === */
+
+/* Garante que nada ultrapasse a largura da tela */
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+}
+
+/* Regras ativadas apenas em telas de celular (até 768px) */
+@media (max-width: 768px) {
+  body {
+    margin: 0;
+    padding: 12px;
+    overflow-x: hidden;
+  }
+
+  /* Transforma o menu horizontal em uma lista vertical fácil de clicar */
+  .menu {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .menu a {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  /* Ajusta o espaçamento das seções */
+  section {
+    width: 100%;
+    padding: 15px 10px;
+    margin: 10px 0;
+  }
+
+  /* Deixa os títulos e textos proporcionais à tela pequena */
+  h1 {
+    font-size: 24px;
+    text-align: center;
+    line-height: 1.3;
+  }
+
+  h2, h3, p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left;
+  }
+}
