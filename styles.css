@@ -101,6 +101,64 @@ section:target {
     display: block;
 }
 
+/* === RESPONSIVO PARA CELULARES (COLE NO FINAL DO ARQUIVO) === */
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+}
+
+/* Faz a seção Início aparecer logo ao abrir o site, antes mesmo de clicar no menu */
+section#inicio {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 12px 8px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .menu a {
+    display: inline-block;
+    width: auto;
+    margin-bottom: 0;
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  main {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  section {
+    min-height: auto;
+    padding: 20px 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  h2, h3 {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}
+
+
 body:not(:has(section:target)) section:first-of-type {
     display: block;
 }
